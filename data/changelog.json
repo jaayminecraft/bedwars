@@ -116,68 +116,39 @@
           "source_title": "Bed Wars Map Rotation Log",
           "source_url": "https://hypixel.net/posts/42022645/",
           "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Dinner Time",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026",
+          "is_new": true
+        },
+        {
+          "name": "Tidings",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026",
+          "is_new": true
+        },
+        {
+          "name": "Toy Box",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026",
+          "is_new": true
         }
       ],
       "left": [],
       "source": "Detected during site build",
       "source_title": "Bed Wars Map Rotation Log",
       "source_url": "https://hypixel.net/posts/42022645/"
-    },
-    {
-      "id": "d84824e9fd3f1226",
-      "date": "December 03, 2026",
-      "timestamp": "2026-12-03T18:38:11+00:00",
-      "type": "map_pending",
-      "map": "Dinner Time",
-      "mode": "Unknown",
-      "event": "",
-      "field": "pending",
-      "label": "New Map Detected",
-      "old": "",
-      "new": "Dinner Time",
-      "source": "https://hypixel.net/posts/42022645/"
-    },
-    {
-      "id": "037669ad6a5b72a1",
-      "date": "December 03, 2026",
-      "timestamp": "2026-12-03T18:38:11+00:00",
-      "type": "map_pending",
-      "map": "Sugarplum",
-      "mode": "Unknown",
-      "event": "",
-      "field": "pending",
-      "label": "New Map Detected",
-      "old": "",
-      "new": "Sugarplum",
-      "source": "https://hypixel.net/posts/42022645/"
-    },
-    {
-      "id": "40cafd52b2101096",
-      "date": "December 03, 2026",
-      "timestamp": "2026-12-03T18:38:11+00:00",
-      "type": "map_pending",
-      "map": "Tidings",
-      "mode": "Unknown",
-      "event": "",
-      "field": "pending",
-      "label": "New Map Detected",
-      "old": "",
-      "new": "Tidings",
-      "source": "https://hypixel.net/posts/42022645/"
-    },
-    {
-      "id": "83b70a9e7035e585",
-      "date": "December 03, 2026",
-      "timestamp": "2026-12-03T18:38:11+00:00",
-      "type": "map_pending",
-      "map": "Toy Box",
-      "mode": "Unknown",
-      "event": "",
-      "field": "pending",
-      "label": "New Map Detected",
-      "old": "",
-      "new": "Toy Box",
-      "source": "https://hypixel.net/posts/42022645/"
     },
     {
       "id": "1b7369b5b2acd123",

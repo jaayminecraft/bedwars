@@ -86,6 +86,27 @@
           "mode": "3s/4s",
           "slug": "snowkeep-stonekeep",
           "event": "Holidays"
+        },
+        {
+          "name": "Dinner Time",
+          "mode": "Solos/Doubles",
+          "slug": "dinner-time",
+          "event": "Holidays",
+          "is_new": true
+        },
+        {
+          "name": "Tidings",
+          "mode": "Solos/Doubles",
+          "slug": "tidings",
+          "event": "Holidays",
+          "is_new": true
+        },
+        {
+          "name": "Toy Box",
+          "mode": "3s/4s",
+          "slug": "toy-box",
+          "event": "Holidays",
+          "is_new": true
         }
       ],
       "left": [],

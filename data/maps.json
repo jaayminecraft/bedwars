@@ -79,40 +79,7 @@
     },
     "rotation_number": 220,
     "last_rotation_delta": {},
-    "pending_new_maps": [
-      {
-        "name": "Dinner Time",
-        "mode": "Unknown",
-        "event": "",
-        "detected_date": "December 03, 2026",
-        "detected_timestamp": "2026-12-03T13:38:11",
-        "source_url": "https://hypixel.net/posts/42022645/"
-      },
-      {
-        "name": "Sugarplum",
-        "mode": "Unknown",
-        "event": "",
-        "detected_date": "December 03, 2026",
-        "detected_timestamp": "2026-12-03T13:38:11",
-        "source_url": "https://hypixel.net/posts/42022645/"
-      },
-      {
-        "name": "Tidings",
-        "mode": "Unknown",
-        "event": "",
-        "detected_date": "December 03, 2026",
-        "detected_timestamp": "2026-12-03T13:38:11",
-        "source_url": "https://hypixel.net/posts/42022645/"
-      },
-      {
-        "name": "Toy Box",
-        "mode": "Unknown",
-        "event": "",
-        "detected_date": "December 03, 2026",
-        "detected_timestamp": "2026-12-03T13:38:11",
-        "source_url": "https://hypixel.net/posts/42022645/"
-      }
-    ],
+    "pending_new_maps": [],
     "last_seasonal_delta": {
       "Holidays": {
         "entered": [
@@ -132,7 +99,10 @@
         ],
         "left": []
       }
-    }
+    },
+    "ignored_map_names": [
+      "Sugarplum"
+    ]
   },
   "maps": [
     {
