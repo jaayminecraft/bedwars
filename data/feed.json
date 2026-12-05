@@ -1,7 +1,176 @@
 {
   "version": 1,
-  "latest_rotation": "November 23, 2026",
+  "latest_rotation": "November 30, 2026",
   "events": [
+    {
+      "id": "1b7369b5b2acd123",
+      "kind": "rotation",
+      "timestamp": "2026-11-30T17:00:26+00:00",
+      "date": "November 30, 2026",
+      "event": "",
+      "entered": [
+        {
+          "name": "Airshow",
+          "mode": "Solos/Doubles",
+          "slug": "airshow"
+        },
+        {
+          "name": "Amazon",
+          "mode": "Solos/Doubles",
+          "slug": "amazon"
+        },
+        {
+          "name": "Babylon",
+          "mode": "Solos/Doubles",
+          "slug": "babylon"
+        },
+        {
+          "name": "Dockyard",
+          "mode": "Solos/Doubles",
+          "slug": "dockyard"
+        },
+        {
+          "name": "Dragon Light",
+          "mode": "Solos/Doubles",
+          "slug": "dragon-light"
+        },
+        {
+          "name": "Keep",
+          "mode": "Solos/Doubles",
+          "slug": "keep"
+        },
+        {
+          "name": "Rooted",
+          "mode": "Solos/Doubles",
+          "slug": "rooted"
+        },
+        {
+          "name": "Yue",
+          "mode": "Solos/Doubles",
+          "slug": "yue"
+        },
+        {
+          "name": "Chained",
+          "mode": "3s/4s",
+          "slug": "chained"
+        },
+        {
+          "name": "Daolong",
+          "mode": "3s/4s",
+          "slug": "daolong"
+        },
+        {
+          "name": "Fang Outpost",
+          "mode": "3s/4s",
+          "slug": "fang-outpost"
+        },
+        {
+          "name": "Harvesting",
+          "mode": "3s/4s",
+          "slug": "harvesting"
+        },
+        {
+          "name": "Lectus",
+          "mode": "3s/4s",
+          "slug": "lectus"
+        },
+        {
+          "name": "Tengshe",
+          "mode": "3s/4s",
+          "slug": "tengshe"
+        },
+        {
+          "name": "Treenan",
+          "mode": "3s/4s",
+          "slug": "treenan"
+        },
+        {
+          "name": "Whiskers",
+          "mode": "3s/4s",
+          "slug": "whiskers"
+        }
+      ],
+      "left": [
+        {
+          "name": "Manor Royale",
+          "mode": "3s/4s",
+          "slug": "manor-royale"
+        },
+        {
+          "name": "Shipwreck",
+          "mode": "3s/4s",
+          "slug": "shipwreck"
+        },
+        {
+          "name": "Blossom",
+          "mode": "Solos/Doubles",
+          "slug": "blossom"
+        },
+        {
+          "name": "Crypt",
+          "mode": "Solos/Doubles",
+          "slug": "crypt"
+        },
+        {
+          "name": "Highland Peaks",
+          "mode": "Solos/Doubles",
+          "slug": "highland-peaks"
+        },
+        {
+          "name": "Hollow",
+          "mode": "Solos/Doubles",
+          "slug": "hollow"
+        },
+        {
+          "name": "Orbit",
+          "mode": "Solos/Doubles",
+          "slug": "orbit"
+        },
+        {
+          "name": "Pernicious",
+          "mode": "Solos/Doubles",
+          "slug": "pernicious"
+        },
+        {
+          "name": "Siege",
+          "mode": "Solos/Doubles",
+          "slug": "siege"
+        },
+        {
+          "name": "Speedway",
+          "mode": "Solos/Doubles",
+          "slug": "speedway"
+        },
+        {
+          "name": "Crimson",
+          "mode": "3s/4s",
+          "slug": "crimson"
+        },
+        {
+          "name": "Deposit",
+          "mode": "3s/4s",
+          "slug": "deposit"
+        },
+        {
+          "name": "Nostalgia",
+          "mode": "3s/4s",
+          "slug": "nostalgia"
+        },
+        {
+          "name": "Paradox",
+          "mode": "3s/4s",
+          "slug": "paradox"
+        },
+        {
+          "name": "Yandi",
+          "mode": "3s/4s",
+          "slug": "yandi"
+        }
+      ],
+      "source_title": "Bed Wars Map Rotation Log",
+      "source_url": "https://hypixel.net/posts/42018049/",
+      "rotation_number": 219
+    },
     {
       "id": "7fb9c4d782f2f2af",
       "kind": "rotation",
@@ -173,8 +342,7 @@
         }
       ],
       "source_title": "Bed Wars Map Rotation Log",
-      "source_url": "https://hypixel.net/posts/42010555/",
-      "rotation_number": 218
+      "source_url": "https://hypixel.net/posts/42010555/"
     },
     {
       "id": "a76fe8d6fe09dc58",
@@ -6969,25 +7137,6 @@
         }
       ],
       "id": "chg-5a7dc5f1247765ac"
-    },
-    {
-      "kind": "change",
-      "category": "build_limit",
-      "timestamp": "2026-07-06T10:33:49+00:00",
-      "date": "June 29, 2026",
-      "map": {
-        "name": "Whiskers",
-        "mode": "3s/4s",
-        "slug": "whiskers"
-      },
-      "changes": [
-        {
-          "label": "Y Range",
-          "old": "22",
-          "new": "23"
-        }
-      ],
-      "id": "chg-b8a5f3e4e94dc1eb"
     }
   ]
 }
