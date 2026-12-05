@@ -1,6 +1,185 @@
 {
   "entries": [
     {
+      "id": "dab5ba71f9c11eac",
+      "date": "December 03, 2026",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "type": "rotation",
+      "map": "Holidays Rotation Update",
+      "mode": "Seasonal",
+      "event": "Holidays",
+      "field": "rotation_summary",
+      "label": "Holidays Rotation Update",
+      "old": "",
+      "new": "",
+      "entered": [
+        {
+          "name": "Blitzen (Lighthouse)",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Fireplace (Lightstone)",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Nutcracker (Apollo)",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Snowy Square",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Sweet Wonderland",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Tinselbury",
+          "mode": "Solos/Doubles",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Comet (Invasion)",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Gingerbread",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Gingerbread Town",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Grotto (Enchanted)",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Loft",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Santa's Rush",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        },
+        {
+          "name": "Snowkeep (Stonekeep)",
+          "mode": "3s/4s",
+          "event": "Holidays",
+          "source_title": "Bed Wars Map Rotation Log",
+          "source_url": "https://hypixel.net/posts/42022645/",
+          "source_date": "December 03, 2026"
+        }
+      ],
+      "left": [],
+      "source": "Detected during site build",
+      "source_title": "Bed Wars Map Rotation Log",
+      "source_url": "https://hypixel.net/posts/42022645/"
+    },
+    {
+      "id": "d84824e9fd3f1226",
+      "date": "December 03, 2026",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "type": "map_pending",
+      "map": "Dinner Time",
+      "mode": "Unknown",
+      "event": "",
+      "field": "pending",
+      "label": "New Map Detected",
+      "old": "",
+      "new": "Dinner Time",
+      "source": "https://hypixel.net/posts/42022645/"
+    },
+    {
+      "id": "037669ad6a5b72a1",
+      "date": "December 03, 2026",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "type": "map_pending",
+      "map": "Sugarplum",
+      "mode": "Unknown",
+      "event": "",
+      "field": "pending",
+      "label": "New Map Detected",
+      "old": "",
+      "new": "Sugarplum",
+      "source": "https://hypixel.net/posts/42022645/"
+    },
+    {
+      "id": "40cafd52b2101096",
+      "date": "December 03, 2026",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "type": "map_pending",
+      "map": "Tidings",
+      "mode": "Unknown",
+      "event": "",
+      "field": "pending",
+      "label": "New Map Detected",
+      "old": "",
+      "new": "Tidings",
+      "source": "https://hypixel.net/posts/42022645/"
+    },
+    {
+      "id": "83b70a9e7035e585",
+      "date": "December 03, 2026",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "type": "map_pending",
+      "map": "Toy Box",
+      "mode": "Unknown",
+      "event": "",
+      "field": "pending",
+      "label": "New Map Detected",
+      "old": "",
+      "new": "Toy Box",
+      "source": "https://hypixel.net/posts/42022645/"
+    },
+    {
       "id": "1b7369b5b2acd123",
       "date": "November 30, 2026",
       "timestamp": "2026-11-30T17:00:26+00:00",
@@ -12165,5 +12344,5 @@
       "source": "Detected during site build"
     }
   ],
-  "last_updated": "November 30, 2026"
+  "last_updated": "December 03, 2026"
 }

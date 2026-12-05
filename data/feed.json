@@ -1,7 +1,98 @@
 {
   "version": 1,
-  "latest_rotation": "November 30, 2026",
+  "latest_rotation": "December 03, 2026",
   "events": [
+    {
+      "id": "dab5ba71f9c11eac",
+      "kind": "rotation",
+      "timestamp": "2026-12-03T18:38:11+00:00",
+      "date": "December 03, 2026",
+      "event": "Holidays",
+      "entered": [
+        {
+          "name": "Blitzen (Lighthouse)",
+          "mode": "Solos/Doubles",
+          "slug": "blitzen-lighthouse",
+          "event": "Holidays"
+        },
+        {
+          "name": "Fireplace (Lightstone)",
+          "mode": "Solos/Doubles",
+          "slug": "fireplace-lightstone",
+          "event": "Holidays"
+        },
+        {
+          "name": "Nutcracker (Apollo)",
+          "mode": "Solos/Doubles",
+          "slug": "nutcracker-apollo",
+          "event": "Holidays"
+        },
+        {
+          "name": "Snowy Square",
+          "mode": "Solos/Doubles",
+          "slug": "snowy-square",
+          "event": "Holidays"
+        },
+        {
+          "name": "Sweet Wonderland",
+          "mode": "Solos/Doubles",
+          "slug": "sweet-wonderland",
+          "event": "Holidays"
+        },
+        {
+          "name": "Tinselbury",
+          "mode": "Solos/Doubles",
+          "slug": "tinselbury",
+          "event": "Holidays"
+        },
+        {
+          "name": "Comet (Invasion)",
+          "mode": "3s/4s",
+          "slug": "comet-invasion",
+          "event": "Holidays"
+        },
+        {
+          "name": "Gingerbread",
+          "mode": "3s/4s",
+          "slug": "gingerbread",
+          "event": "Holidays"
+        },
+        {
+          "name": "Gingerbread Town",
+          "mode": "3s/4s",
+          "slug": "gingerbread-town",
+          "event": "Holidays"
+        },
+        {
+          "name": "Grotto (Enchanted)",
+          "mode": "3s/4s",
+          "slug": "grotto-enchanted",
+          "event": "Holidays"
+        },
+        {
+          "name": "Loft",
+          "mode": "3s/4s",
+          "slug": "loft",
+          "event": "Holidays"
+        },
+        {
+          "name": "Santa's Rush",
+          "mode": "3s/4s",
+          "slug": "santa-s-rush",
+          "event": "Holidays"
+        },
+        {
+          "name": "Snowkeep (Stonekeep)",
+          "mode": "3s/4s",
+          "slug": "snowkeep-stonekeep",
+          "event": "Holidays"
+        }
+      ],
+      "left": [],
+      "source_title": "Bed Wars Map Rotation Log",
+      "source_url": "https://hypixel.net/posts/42022645/",
+      "rotation_number": 220
+    },
     {
       "id": "1b7369b5b2acd123",
       "kind": "rotation",
@@ -168,8 +259,7 @@
         }
       ],
       "source_title": "Bed Wars Map Rotation Log",
-      "source_url": "https://hypixel.net/posts/42018049/",
-      "rotation_number": 219
+      "source_url": "https://hypixel.net/posts/42018049/"
     },
     {
       "id": "7fb9c4d782f2f2af",
@@ -7118,25 +7208,6 @@
         }
       ],
       "id": "chg-b850fa6a43bcd144"
-    },
-    {
-      "kind": "change",
-      "category": "build_limit",
-      "timestamp": "2026-07-06T10:33:49+00:00",
-      "date": "June 29, 2026",
-      "map": {
-        "name": "Usagi",
-        "mode": "3s/4s",
-        "slug": "usagi"
-      },
-      "changes": [
-        {
-          "label": "Y Range",
-          "old": "32",
-          "new": "33"
-        }
-      ],
-      "id": "chg-5a7dc5f1247765ac"
     }
   ]
 }
